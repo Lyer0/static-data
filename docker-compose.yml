@@ -12,7 +12,7 @@ services:
     ports: ["8002:8002"]
     environment:
       DB_PATH: /data/staticdb
-      CUSTOMER_SERVICE_URL: http://customer:8081
+      CUSTOMER_URL: http://customer:8001
     volumes:
       - dbdata:/data
     depends_on:
