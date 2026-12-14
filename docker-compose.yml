@@ -1,5 +1,5 @@
 services:
-  customer-service:
+  customer:
     build: ./customer
     ports: ["8001:8001"]
     environment:
@@ -7,7 +7,7 @@ services:
     volumes:
       - dbdata:/data
 
-  account-service:
+  account:
     build: ./account
     ports: ["8002:8002"]
     environment:
